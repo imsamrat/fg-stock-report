@@ -3,7 +3,7 @@ name: Daily FG Stock Report
 on:
   schedule:
     # 1:41 AM Dhaka Time = 19:41 UTC
-    - cron: "41 15 * * *"
+    - cron: "17 1 * * *"
       timezone: "Asia/Dhaka"
   workflow_dispatch: # Allow manual trigger
 
